@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(TimerApp VERSION 1.0)
+set(CMAKE_C_STANDARD 99)
+add_executable(timer timer.c)
+install(TARGETS timer DESTINATION bin)

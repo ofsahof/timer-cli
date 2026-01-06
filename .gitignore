@@ -1,0 +1,14 @@
+build/
+*.o
+*.obj
+
+timer
+timer.exe
+
+timer_state.dat
+.timer_state.dat
+
+.vscode/
+.idea/
+*.swp
+.DS_Store
